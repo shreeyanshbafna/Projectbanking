@@ -26,12 +26,12 @@ Thumbs.db
 # Maven and Spring Boot Includes
 # ===========================
 
-# Keep pom.xml files
+# Keep Maven config
 !pom.xml
 
-# Keep Java source code
-!src/main/java/**
-!src/test/java/**
+# Keep Java source code (main + test)
+!src/main/**
+!src/test/**
 
 # Keep properties/yml configs
 !src/main/resources/application*.properties
