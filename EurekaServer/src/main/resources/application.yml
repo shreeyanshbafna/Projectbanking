@@ -1,0 +1,14 @@
+# application.yml
+server:
+  port: 8761
+
+eureka:
+  instance:
+    ip-address: 127.0.0.1
+    hostname: localhost
+    prefer-ip-address: true
+    instance-id: ${spring.application.name}:${server.port}
+
+  client:
+    register-with-eureka: false
+    fetch-registry: false

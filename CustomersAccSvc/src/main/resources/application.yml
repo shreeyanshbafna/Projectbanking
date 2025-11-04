@@ -1,0 +1,41 @@
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%-5level] [traceId=%X{traceId}] [%t] %c{1} - %msg%n"
+  level:
+    root: INFO
+    org.springframework.cloud.gateway: DEBUG
+    org.springframework.web: DEBUG
+    com.netflix.discovery: OFF
+    com.netflix.eureka: OFF
+    org.springframework.cloud.netflix.eureka: OFF
+server:
+  port: 9001
+
+spring:
+  application:
+    name: customeraccsvc
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/bankdb
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+    ip-address: 127.0.0.1
+    hostname: localhost
+    instance-id: ${spring.application.name}:${server.port}

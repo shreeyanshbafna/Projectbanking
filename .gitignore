@@ -1,0 +1,41 @@
+# ===========================
+# Global Ignore Rules
+# ===========================
+
+# Build output
+target/
+build/
+out/
+bin/
+
+# IDE specific
+.idea/
+.vscode/
+*.iml
+*.classpath
+*.project
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Maven and Spring Boot Includes
+# ===========================
+
+# Keep pom.xml files
+!pom.xml
+
+# Keep Java source code
+!src/main/java/**
+!src/test/java/**
+
+# Keep properties/yml configs
+!src/main/resources/application*.properties
+!src/main/resources/application*.yml
+
+# Keep gitignore
+!.gitignore
